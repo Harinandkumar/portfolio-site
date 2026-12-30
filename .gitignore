@@ -1,0 +1,9 @@
+node_modules/
+preview/
+*.tar.gz
+shoot.js
+reshoot.js
+reshoot2.js
+preview.js
+package.json
+package-lock.json
